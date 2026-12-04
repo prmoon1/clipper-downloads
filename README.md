@@ -31,23 +31,41 @@ After that it opens normally.
 ## What it does
 
 - Drop a long video (MP4, MOV, MKV, WebM; any length, up to 4K and beyond).
-- Picks the best moments: with the free picker, or with **Claude AI** if you add your own key.
+- Picks the best moments: with the free picker, or with **AI** (Claude, ChatGPT, Gemini or Grok) if you add your own key.
 - Frames them for 9:16, 4:5, 1:1 or 16:9: follows the speaker, split screen for two people, follows the action in
   gameplay and sports.
 - Word-by-word captions (English) in 11 styles and 7 fonts.
 - Short editor: trim, change layout or who to follow, fix caption words, rename.
 - Export in 720p, 1080p, 1440p or 4K.
 
-## Claude AI (optional)
+## AI (optional): Claude, ChatGPT, Gemini or Grok
 
-Clipper works without AI. With **your own** Anthropic API key, Claude picks the moments (with titles) and checks
-caption words. In Clipper, click **AI: off** in the top bar, paste your key and press **Test and save**.
+Clipper works without AI. With **your own** API key from one of these AI companies, the AI picks the moments (with
+titles) and checks caption words. In Clipper, click **AI: off** in the top bar, choose the company, paste your key
+and press **Test and save** (the test is free).
 
-- Create a key at [console.anthropic.com](https://console.anthropic.com) → API keys (add a little credit first).
-- Cost is billed by Anthropic to your account: about **$0.03** (Speed) to **$0.06** (Quality) per video.
-- Your key is stored encrypted on your PC for your Windows user, and only sent to Anthropic.
-- With a key, only the spoken words as text (and a few still frames for action videos) go to Anthropic.
-- Tip: set a monthly spending limit in the Anthropic Console.
+| AI | Company | Get a key |
+|---|---|---|
+| Claude | Anthropic | [console.anthropic.com](https://console.anthropic.com) → API keys |
+| ChatGPT | OpenAI | [platform.openai.com](https://platform.openai.com) → API keys |
+| Gemini | Google | [aistudio.google.com](https://aistudio.google.com) → Get API key |
+| Grok | xAI | [console.x.ai](https://console.x.ai) → API keys |
+
+- **Several keys:** add more than one and set their order. If one fails (outage, no credit, a refusal), the next
+  one is asked; if all fail, the free picker takes over.
+- **Speed or Quality:** each AI's quick or strongest model; you can change the models under **Models**.
+- Cost is billed by that company to your account: a few cents per video (Claude: about **$0.03** Speed to
+  **$0.06** Quality). Tip: set a monthly spending limit in their console.
+- Your keys are stored encrypted on your PC (Windows: for your user; Mac: in your Keychain), and each key is only
+  sent to its own company.
+- With a key, only the spoken words as text (and a few still frames for action videos) go to the AI company whose
+  key is used.
+
+## Error reports (optional)
+
+If something fails, a **Send report** button can open your email app with a short report (what failed, app version,
+your system, the video's length and format). File names, folder paths and keys are removed, and nothing is sent
+unless you press Send. Clipper asks once at first start whether to offer this; change it any time in AI settings.
 
 ## Requirements
 

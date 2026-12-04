@@ -45,7 +45,7 @@ GPU edition only
 ------------------------------------------------------------------------------------------------------------------------
 Caption fonts                                                                    SIL Open Font License 1.1 (OFL)
 ------------------------------------------------------------------------------------------------------------------------
-Noto Sans family (Google), Montserrat, Poppins, Archivo Black, Anton, Bebas Neue, Bangers.
+Noto Sans family, Noto Serif, Noto Sans Mono (Google), Montserrat, Poppins, Archivo Black, Anton, Bebas Neue, Bangers.
 License text: https://openfontlicense.org (a copy of each font's license is in the engine's fonts folder).
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -66,8 +66,10 @@ Program and libraries
 - Microsoft Edge WebView2 runtime - Microsoft - installed by Windows / the WebView2 installer
 
 ------------------------------------------------------------------------------------------------------------------------
-Claude AI (optional)
+AI (optional)
 ------------------------------------------------------------------------------------------------------------------------
-With your own Anthropic API key, Clipper sends the spoken words of your video as text (and a few still frames for
-action videos) to Anthropic's Claude to pick moments and check captions. Use of Claude is governed by Anthropic's
-terms: https://www.anthropic.com/legal. Without a key, nothing is sent anywhere.
+With your own API key from an AI company you choose (Anthropic Claude, OpenAI ChatGPT, Google Gemini or
+xAI Grok), the app sends the spoken words of your video as text (and on the PC, a few still
+frames for action videos) to that company to pick moments and check captions. With several keys, the next company is
+asked only when the one before it fails. Each service is governed by its own company's terms (for Claude:
+https://www.anthropic.com/legal). Without a key, nothing is sent anywhere.
