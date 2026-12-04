@@ -20,7 +20,7 @@
 <body>
 <main>
   <h1>ClipMax privacy policy</h1>
-  <p class="muted">Last updated: 25 November 2026</p>
+  <p class="muted">Last updated: 4 December 2026</p>
 
   <p>ClipMax is an Android app that turns your long videos into short clips. This page explains what happens to your
     data. The short version: <b>your videos never leave your phone.</b> We (the developer) run no servers and receive
@@ -36,13 +36,24 @@
   <p>The first time you make clips, ClipMax downloads its speech recognition models (whisper.cpp) from Hugging Face
     (huggingface.co). As with any download, Hugging Face can see your IP address. Nothing about your videos is sent.</p>
 
-  <h2>AI picking with your own Claude key (optional)</h2>
-  <p>If you add your own Anthropic API key in AI settings, ClipMax sends the <b>words spoken in your video</b> (the
-    transcript text, with timings) and the video's file name straight from your phone to Anthropic's API to pick the
-    best moments and check captions. No video, picture or sound is sent. Anthropic handles this data under its own
-    terms and privacy policy (anthropic.com/legal/privacy) and your API account. Without a key, nothing is sent and
-    the free on-phone picker is used. Your key stays in the app's private storage on your phone and is only ever sent
-    to Anthropic.</p>
+  <h2>Error reports (optional, sent by you)</h2>
+  <p>When ClipMax first starts, it asks whether it may prepare error reports. If you allow it and something fails,
+    a <b>Send report</b> button opens your own email app with a short report addressed to us (clipmax.support@gmail.com): what failed and at
+    which step, the app version, your phone model and Android version, the video's length, size and format, and
+    which AI company (if any) was in use. It never contains your videos, the words spoken in them, file names,
+    folder paths or API keys. Nothing is sent unless you press Send in your email app, and you can read or change
+    the report first. We use reports only to fix problems in ClipMax and delete them once the problem is fixed. You
+    can turn this off any time in AI settings.</p>
+
+  <h2>AI picking with your own AI key (optional)</h2>
+  <p>If you add your own API key in AI settings from an AI company you choose (Anthropic Claude, OpenAI ChatGPT,
+    Google Gemini or xAI Grok), ClipMax sends the <b>words spoken in your video</b>
+    (the transcript text, with timings) and the video's file name straight from your phone to that company's API to
+    pick the best moments and check captions. No video, picture or sound is sent. If you add keys from several
+    companies, the next one is used only when the one before it fails. Each company handles this data under its own
+    terms and privacy policy and your API account with them. Without a key, nothing is sent and the free on-phone
+    picker is used. Your keys are stored encrypted in the app's private storage on your phone, and each key is only
+    ever sent to the company it belongs to.</p>
 
   <h2>Ads</h2>
   <p>The free version shows ads from Google AdMob: a banner on some screens and a video ad before an export. Google's
