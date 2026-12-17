@@ -1,13 +1,13 @@
-Clipper - third-party software notices
+ClipMax - third-party software notices
 
-Clipper is free software for personal use. It is built on the open-source projects below. Thank you to their authors.
-Full license texts are available at the links given. Clipper itself makes shorts on your own PC; your videos are not
-uploaded anywhere.
+ClipMax is free software for personal use. It is built on the open-source projects below. Thank you to their authors.
+Full license texts are available at the links given. ClipMax itself makes shorts on your own PC; see
+PRIVACY.md for what its optional features send.
 
 ------------------------------------------------------------------------------------------------------------------------
 FFmpeg (video and audio processing)                                   GNU Lesser General Public License v2.1 or later
 ------------------------------------------------------------------------------------------------------------------------
-Clipper ships an unmodified LGPL build of FFmpeg as a separate program (ffmpeg.exe / ffprobe in the engine folder).
+ClipMax ships an unmodified LGPL build of FFmpeg as a separate program (ffmpeg.exe / ffprobe in the engine folder).
 - FFmpeg source code: https://github.com/FFmpeg/FFmpeg (the release branch named in "ffmpeg -version")
 - Build scripts used (LGPL configuration, no GPL parts): https://github.com/BtbN/FFmpeg-Builds
 - License text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
